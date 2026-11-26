@@ -1,0 +1,20 @@
+{
+  "name": "langchain-course-elite",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.5.1",
+    "@langchain/google-genai": "^2.3.7",
+    "@langchain/openai": "^1.8.5",
+    "dotenv": "^18.0.10",
+    "langchain": "^1.6.8"
+  }
+}
